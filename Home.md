@@ -1,1 +1,1 @@
-Welcome to the starsandswag wiki!
+STARS & SWAG
